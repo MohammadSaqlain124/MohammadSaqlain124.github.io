@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohd Saqlain Hussain — Software Engineer</title>
-<meta name="description" content="Mohd Saqlain Hussain — computer science student building backend systems, full-stack apps, and computational astronomy tools.">
+<title>Mohd Saqlain Hussain · Software Engineer</title>
+<meta name="description" content="Mohd Saqlain Hussain, a computer science student building backend systems, full-stack apps, and computational astronomy tools.">
 <script>document.documentElement.className = 'js';</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,7 +13,7 @@
 
 <style>
 /* ============================================================
-   PLATE NEGATIVE  —  an astronomer reads a sky-survey plate as a
+   PLATE NEGATIVE. An astronomer reads a sky-survey plate as a
    negative: pale ground, dark stars. Faint detail is easier to see.
    The page defaults to the plate; the toggle flips to the sky.
    ============================================================ */
@@ -73,7 +73,8 @@ em{font-style:italic}
   padding:14vh 0 0;border-bottom:1px solid var(--rule);overflow:hidden}
 #field{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
 .hero .wrap{position:relative;z-index:1}
-.hero-eyebrow{margin-bottom:26px;opacity:0}
+.hero-eyebrow{margin-bottom:26px;opacity:0;font-size:.92rem;letter-spacing:.13em}
+.hero-eyebrow strong{color:var(--ink);font-weight:500}
 .hero h1{font-size:clamp(2.6rem,7.2vw,6rem);max-width:15ch;margin-bottom:30px}
 .hero h1 .w{display:inline-block;opacity:0;transform:translateY(.5em)}
 .hero h1 em{color:var(--oiii)}
@@ -204,11 +205,11 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
 <header class="hero" id="top">
   <canvas id="field" aria-hidden="true"></canvas>
   <div class="wrap">
-    <p class="mono hero-eyebrow">Mohd Saqlain Hussain &nbsp;·&nbsp; Bareilly, India</p>
+    <p class="mono hero-eyebrow"><strong>Mohd Saqlain Hussain</strong> &nbsp;·&nbsp; Bareilly, India</p>
     <h1 class="display" id="headline">I build backend systems, and I point them at the <em>sky</em>.</h1>
     <p class="hero-lede">
-      Third-year computer science student. Python and the MERN stack for the systems,
-      astronomy for the reason I keep opening the editor.
+      Fourth-year computer science student. I use Python and the MERN stack for the
+      systems, and astronomy is what got me into all of it.
     </p>
     <p class="rotator" aria-hidden="true"><b id="rot"></b></p>
     <nav class="hero-links" aria-label="Primary">
@@ -226,7 +227,7 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
 <!-- ============================ INDEX STRIP ============================ -->
 <section class="index-strip">
   <div class="wrap">
-    <div class="idx rise"><span class="n" data-count="6">0</span><span class="l">Builds worth your time</span></div>
+    <div class="idx rise"><span class="n" data-count="15" data-suffix="+">0</span><span class="l">Projects built</span></div>
     <div class="idx rise"><span class="n" data-count="2">0</span><span class="l">Hackathons</span></div>
     <div class="idx rise"><span class="n" data-count="100000" data-suffix="">0</span><span class="l">Profiles ranked · TrueFit</span></div>
     <div class="idx rise"><span class="n">2027</span><span class="l">B.Tech · Invertis Univ.</span></div>
@@ -242,8 +243,8 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
     <article class="entry rise">
       <div class="entry-meta"><p class="tag">Solo · Shipped</p><p>Backend · Astronomy</p><p>2026</p></div>
       <div class="entry-body">
-        <h3>Astrolabe — astronomical event API</h3>
-        <p class="desc">Tells you what's worth going outside for. Computes <strong>ISS passes for your coordinates</strong>, meteor-shower peaks and eclipses, then filters by <strong>real visibility</strong> — darkness, horizon, Moon interference — so it never emails you about something you can't see. A scheduler refreshes live orbital data, SQLAlchemy holds the catalogue, and a pytest suite covers the orbital math so a bad refactor can't quietly ruin a prediction.</p>
+        <h3>Astrolabe: astronomical event API</h3>
+        <p class="desc">A FastAPI service that shows which sky events you can actually see from where you are. It computes <strong>ISS passes for your coordinates</strong>, meteor-shower peaks and eclipses, then filters them by <strong>real visibility</strong> (darkness, horizon, and Moon interference), so you only hear about events worth going outside for. A background scheduler refreshes live orbital data, SQLAlchemy stores the event catalogue, and a pytest suite covers the orbital math.</p>
         <div class="stack"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>Skyfield</span><span>APScheduler</span><span>pytest</span></div>
         <div class="entry-links"><a class="u" href="https://github.com/MohammadSaqlain124/astrolabe" target="_blank" rel="noopener">Repository →</a></div>
       </div>
@@ -252,8 +253,8 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
     <article class="entry rise">
       <div class="entry-meta"><p class="tag">Solo · Shipped</p><p>Full stack · MERN</p><p>2026</p></div>
       <div class="entry-body">
-        <h3>FocusForge — focus tracker with a burnout engine</h3>
-        <p class="desc">A focus tracker that watches for the thing most trackers reward: burnout. Full <strong>JWT auth from scratch</strong> — bcrypt hashing, protected routes, an axios interceptor that auto-logs-out on 401 — over a layered Express API. An <strong>insights engine</strong> rolls raw session logs into streaks and a burnout score that flags when a streak has stopped being healthy.</p>
+        <h3>FocusForge: focus tracker with a burnout detector</h3>
+        <p class="desc">A MERN focus tracker that also watches for burnout. I wrote the <strong>authentication from scratch</strong>: bcrypt password hashing, JWT, protected routes, and an axios interceptor that logs the user out on a 401, all over a layered Express API. An <strong>insights engine</strong> turns raw session logs into focus streaks and a burnout score that warns you when you have been pushing too hard.</p>
         <div class="stack"><span>React</span><span>Express</span><span>MongoDB</span><span>Node.js</span><span>JWT</span><span>bcrypt</span></div>
         <div class="entry-links"><a class="u" href="https://github.com/MohammadSaqlain124/focusforge" target="_blank" rel="noopener">Repository →</a></div>
       </div>
@@ -262,8 +263,8 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
     <article class="entry rise">
       <div class="entry-meta"><p class="tag">Solo · Shipped</p><p>Backend · Docker</p><p>2026</p></div>
       <div class="entry-body">
-        <h3>Sketchify — image-to-sketch API</h3>
-        <p class="desc">Turns a photo into line art through selectable styles. Each style is a class behind a common interface — a <strong>strategy pattern</strong>, so adding a new look is one new file, nothing else changes. The API rejects empty uploads and oversized files with the right status codes before it ever touches OpenCV, and it's <strong>containerised for Cloud Run</strong> with config from the environment.</p>
+        <h3>Sketchify: image-to-sketch API</h3>
+        <p class="desc">A FastAPI service that turns a photo into line art. Each sketch style is a separate class behind one interface (a <strong>strategy pattern</strong>), so adding a new style means adding a single file. The API validates the upload size and type and returns proper HTTP status codes before any image processing runs. It is <strong>containerised with Docker for Cloud Run</strong> and configured through environment variables.</p>
         <div class="stack"><span>FastAPI</span><span>OpenCV</span><span>Docker</span><span>Cloud Run</span></div>
         <div class="entry-links"><a class="u" href="https://github.com/MohammadSaqlain124/sketchify" target="_blank" rel="noopener">Repository →</a></div>
       </div>
@@ -272,8 +273,8 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
     <article class="entry rise">
       <div class="entry-meta"><p class="tag">Team · Hackathon</p><p>Ranking engine</p><p>2026</p></div>
       <div class="entry-body">
-        <h3>TrueFit — explainable candidate ranking</h3>
-        <p class="desc">A ranking engine that scores <strong>genuine role fit over keyword overlap</strong> across a 100,000-profile pool, using a rule-based eligibility gate plus embedding-based relevance and a reason for every score. Engineered to run <strong>CPU-only in under a minute</strong> with reproducible, validated output. Built with a team for a Data &amp; AI challenge.</p>
+        <h3>TrueFit: explainable candidate ranking</h3>
+        <p class="desc">A ranking engine that scores how well a candidate fits a role instead of just <strong>matching keywords</strong>, across a pool of 100,000 profiles. It combines a rule-based eligibility check with embedding-based relevance and gives a reason for each score. It runs on <strong>CPU in under a minute</strong> with reproducible output. Built with a team for a Data and AI challenge.</p>
         <div class="stack"><span>Python</span><span>Embeddings</span><span>scikit-learn</span><span>pandas</span></div>
         <div class="entry-links"><a class="u" href="https://github.com/MohammadSaqlain124/null-hypothesis-truefit" target="_blank" rel="noopener">Repository →</a></div>
       </div>
@@ -283,7 +284,7 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
       <div class="entry-meta"><p class="tag">Team · Hackathon</p><p>ML · Data pipeline</p><p>2026</p></div>
       <div class="entry-body">
         <h3>Solar-flare nowcasting</h3>
-        <p class="desc">A PyTorch pipeline that forecasts solar flares from space-weather observations, with <strong>walk-forward cross-validation</strong> so future data never leaks into training, plus ablations and multi-seed runs. Scoped honestly: this is nowcasting — minutes ahead — not day-ahead prediction, and the write-up says so.</p>
+        <p class="desc">A PyTorch pipeline that forecasts solar flares from space-weather data. It uses <strong>walk-forward cross-validation</strong> so future data never leaks into training, plus ablation and multi-seed runs to check the results hold up. It does short-term nowcasting, minutes ahead, rather than day-ahead prediction.</p>
         <div class="stack"><span>Python</span><span>PyTorch</span><span>NumPy</span><span>Astropy</span><span>FITS</span></div>
         <div class="entry-links"><a class="u" href="https://github.com/MohammadSaqlain124/solar-flare-nowcast" target="_blank" rel="noopener">Repository →</a></div>
       </div>
@@ -292,8 +293,8 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
     <article class="entry rise">
       <div class="entry-meta"><p class="tag">Solo · Shipped</p><p>Machine learning</p><p>2026</p></div>
       <div class="entry-body">
-        <h3>Exoplanet detection — NASA Kepler</h3>
-        <p class="desc">A classification pipeline on <strong>NASA Kepler data</strong> — preprocessing, EDA, feature engineering — to separate real exoplanet candidates from noise. Evaluated with <strong>precision and recall</strong> rather than raw accuracy, because the positives are rare and accuracy would flatter a lazy model.</p>
+        <h3>Exoplanet detection: NASA Kepler</h3>
+        <p class="desc">A classification pipeline on <strong>NASA Kepler data</strong> that separates real exoplanet candidates from noise, with preprocessing, EDA, and feature engineering. I evaluated it with <strong>precision and recall</strong> rather than plain accuracy, since the positive cases are rare and accuracy alone would make the model look better than it is.</p>
         <div class="stack"><span>scikit-learn</span><span>pandas</span><span>NumPy</span><span>Matplotlib</span></div>
         <div class="entry-links"><a class="u" href="https://github.com/MohammadSaqlain124/exoplanet-detection-ml" target="_blank" rel="noopener">Repository →</a></div>
       </div>
@@ -311,7 +312,7 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
 <!-- ============================ SKILLS ============================ -->
 <section class="band" id="skills">
   <div class="wrap">
-    <div class="band-head rise"><h2>Instruments</h2><span class="rule"></span><span class="mono">The stack I reach for</span></div>
+    <div class="band-head rise"><h2>Instruments</h2><span class="rule"></span><span class="mono">The stack I use</span></div>
     <div class="skills">
       <div class="skill-group rise"><h4>Backend</h4><ul><li>Python</li><li>FastAPI</li><li>Node.js / Express</li><li>REST APIs</li><li>JWT auth</li><li>SQLAlchemy</li></ul></div>
       <div class="skill-group rise"><h4>Frontend</h4><ul><li>React</li><li>JavaScript</li><li>HTML / CSS</li><li>Vite</li><li>Bootstrap</li></ul></div>
@@ -327,12 +328,12 @@ footer p{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.
     <div class="band-head rise"><h2>About</h2><span class="rule"></span><span class="mono">The short version</span></div>
     <div class="about-grid">
       <div class="rise">
-        <p>I'm a third-year computer science student at <strong>Invertis University</strong>. I got into astronomy first, and that's what pushed me to get good at the unglamorous parts of software — data, APIs, testing, and getting a thing deployed instead of leaving it in a notebook.</p>
-        <p>Most of what I build sits where <strong>software meets science</strong>: a FastAPI service that predicts what you can see in tonight's sky, a pipeline that nowcasts solar flares, a MERN app with auth I wrote myself. I care about code that a teammate can read and a test can catch.</p>
-        <p>Right now I'm looking for a <strong>software / full-stack internship</strong> — a team to learn from and ship with.</p>
+        <p>I'm a fourth-year computer science student at <strong>Invertis University</strong>. Astronomy got me into programming first, and it pushed me to get good at the practical parts of software: working with data, building APIs, writing tests, and actually shipping things instead of leaving them half-finished.</p>
+        <p>Most of what I build sits <strong>between software and science</strong>. I've written a FastAPI service that predicts what's visible in the night sky, a pipeline that nowcasts solar flares, and a MERN app with authentication I built myself. I try to write code that a teammate can read and change without guessing.</p>
+        <p>Right now I'm looking for a <strong>software or full-stack internship</strong>, a team I can learn from and ship real work with.</p>
       </div>
       <div class="facts rise">
-        <div><span>Degree</span><span>B.Tech CSE, 2023–27</span></div>
+        <div><span>Degree</span><span>B.Tech CSE, 2023 to 2027</span></div>
         <div><span>Focus</span><span>Backend · Full-stack</span></div>
         <div><span>Also</span><span>Computational astronomy</span></div>
         <div><span>Certs</span><span>Meta · Microsoft</span></div>
@@ -399,7 +400,7 @@ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 (function(){
   if(reduce){document.getElementById('rot').textContent='FastAPI · MERN · computational astronomy';return;}
   const el=document.getElementById('rot');
-  const lines=['builds production-style APIs in FastAPI','ships full-stack apps on the MERN stack','writes tests so refactors stay honest','points all of it at the night sky'];
+  const lines=['FastAPI backends','MERN full-stack apps','machine learning for astronomy','code that ships with tests'];
   let li=0,ci=0,del=false;
   function tick(){
     const t=lines[li];
@@ -489,7 +490,7 @@ addEventListener('scroll',()=>{
 document.body.classList.add('ready');
 if(reduce){
   document.querySelectorAll('.rise').forEach(el=>el.classList.add('in'));
-  document.querySelectorAll('[data-count]').forEach(el=>el.textContent=fmt(+el.dataset.count));
+  document.querySelectorAll('[data-count]').forEach(el=>el.textContent=fmt(+el.dataset.count)+(el.dataset.suffix||''));
 }else{
   const io=new IntersectionObserver((es)=>{es.forEach(e=>{
     if(e.isIntersecting){e.target.classList.add('in');
@@ -502,10 +503,10 @@ if(reduce){
 }
 function fmt(n){return n>=1000?(n/1000)+'k':(''+n).padStart(2,'0');}
 function count(el){
-  const target=+el.dataset.count; if(el._done)return; el._done=true;
-  let cur=0; const t0=performance.now(), dur=1300;
+  const target=+el.dataset.count, suf=el.dataset.suffix||''; if(el._done)return; el._done=true;
+  const t0=performance.now(), dur=1300;
   function step(t){const p=Math.min((t-t0)/dur,1); const e=1-Math.pow(1-p,3);
-    el.textContent=fmt(Math.round(target*e)); if(p<1)requestAnimationFrame(step);}
+    el.textContent=fmt(Math.round(target*e))+(p>=1?suf:''); if(p<1)requestAnimationFrame(step);}
   requestAnimationFrame(step);
 }
 /* scrollspy dots */
